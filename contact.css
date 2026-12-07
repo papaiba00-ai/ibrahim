@@ -1,0 +1,37 @@
+.contact-message 
+{
+	color: blue;
+	font-size: 16px;
+}    
+
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}   
+
+h1 {
+    color: blue;
+    font-size: 24px;
+}
+
+p {
+    color: black;   
+    font-size: 16px;    
+}
+
+button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}   
+
